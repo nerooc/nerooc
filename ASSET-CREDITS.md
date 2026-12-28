@@ -8,6 +8,17 @@ This profile uses Code & Visuals artwork and project imagery supplied by Tomasz 
 
 SVGs include their fonts, icons and screenshots. No external image service is required to display them. Animation respects reduced-motion preferences.
 
+## Profile artwork
+
+`scripts/build_art.py` builds the header, contact bar, project tiles and tools panel from the sources in `art/`. Change the copy or colours in the script, then run:
+
+```sh
+pip install fonttools uharfbuzz
+python3 scripts/build_art.py
+```
+
+Project screenshots come from [codeandvisuals.dev](https://codeandvisuals.dev/en). Technology marks in `art/icons.json` are from Simple Icons (CC0). Outlined type: [Sora](art/fonts/SORA-OFL.txt), [Hanken Grotesk](assets/type/HANKEN-OFL.txt) and [Barlow Condensed](art/fonts/BARLOW-OFL.txt), under the SIL Open Font License. `assets/still/` holds the versions shown to visitors who ask for reduced motion.
+
 ## Activity calendar
 
 The calendar refreshes automatically every day at **05:17 UTC** through [Refresh profile activity](https://github.com/nerooc/nerooc/actions/workflows/activity.yml), which can also be run manually from Actions. This is 06:17 in Warsaw during winter and 07:17 during summer; GitHub may delay scheduled runs.
