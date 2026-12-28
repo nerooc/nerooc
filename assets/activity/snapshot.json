@@ -2,45 +2,10 @@
   "schema_version": 1,
   "username": "nerooc",
   "source": "https://github.com/users/nerooc/contributions",
-  "fetched_at": "2026-12-26T11:41:39+00:00",
-  "period_start": "2025-12-21",
-  "period_end": "2026-12-26",
+  "fetched_at": "2026-12-28T14:19:21+00:00",
+  "period_start": "2025-12-28",
+  "period_end": "2026-12-28",
   "days": [
-    {
-      "date": "2025-12-21",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-22",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-23",
-      "level": 2,
-      "count": 10
-    },
-    {
-      "date": "2025-12-24",
-      "level": 3,
-      "count": 16
-    },
-    {
-      "date": "2025-12-25",
-      "level": 1,
-      "count": 4
-    },
-    {
-      "date": "2025-12-26",
-      "level": 1,
-      "count": 7
-    },
-    {
-      "date": "2025-12-27",
-      "level": 1,
-      "count": 6
-    },
     {
       "date": "2025-12-28",
       "level": 0,
@@ -1858,8 +1823,18 @@
     },
     {
       "date": "2026-12-26",
+      "level": 4,
+      "count": 26
+    },
+    {
+      "date": "2026-12-27",
+      "level": 2,
+      "count": 14
+    },
+    {
+      "date": "2026-12-28",
       "level": 1,
-      "count": 6
+      "count": 2
     }
   ]
 }
